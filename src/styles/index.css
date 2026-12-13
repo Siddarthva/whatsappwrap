@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-forest: #075e45;
+  --color-wa-green: #128c5e;
+  --color-emerald: #25d366;
+  --color-mint: #b9f5d0;
+  --color-pale-mint: #e8f7ef;
+  --color-deep-green: #061c15;
+  --color-soft-bg: #e8f7ef;
+  --color-surface: #ffffff;
+  --color-text-primary: #14231b;
+  --color-text-secondary: #748078;
+  --color-border: #cbe8d7;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-soft-bg);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-emerald);
+  outline-offset: 2px;
+}
+
+.whatsappwrap-poster-canvas {
+  width: 720px;
+  height: 900px;
+  overflow: hidden;
+  box-sizing: border-box;
+  position: relative;
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

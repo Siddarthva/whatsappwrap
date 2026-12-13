@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment variables & secrets (keep .env.example committed)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Vite & production build outputs
+dist/
+dist-ssr/
+.vite/
+.cache/
+
+# Vercel deployment artifacts
+.vercel/
+
+# Testing, linting & coverage
+coverage/
+.nyc_output/
+.eslintcache
+junit.xml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Sample / exported WhatsApp chats & generated Wrapped outputs (privacy)
+WhatsApp Chat*.txt
+_chat.txt
+/exports/
+WhatsAppWrap_*.png
+WhatsAppWrap_*.pdf
+
+# Editor & IDE files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
