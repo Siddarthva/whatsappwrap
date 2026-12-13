@@ -29,52 +29,6 @@ WhatsAppWrap is a privacy-first web application that turns exported WhatsApp `.t
 
 ---
 
-## Local Development
-
-1. Install dependencies:
-
-```bash
-npm install
-```
-
-2. Configure `.env.local` (never commit `.env.local`):
-
-```env
-GROQ_API_KEY=your_groq_api_key_here
-GROQ_MODEL=llama-3.3-70b-versatile
-VITE_APP_NAME=WhatsAppWrap
-VITE_APP_ENV=development
-```
-
-> Leave `GROQ_API_KEY` and `GROQ_MODEL` empty to run purely in offline deterministic mode.
-
-3. Run locally:
-
-```bash
-npm run dev
-npm run lint
-npm run test
-npm run build
-```
-
----
-
-## Environment Configuration
-
-Root template [.env.example](.env.example):
-
-```env
-GROQ_API_KEY=
-GROQ_MODEL=
-VITE_APP_NAME=WhatsAppWrap
-VITE_APP_ENV=production
-```
-
-- `GROQ_API_KEY` and `GROQ_MODEL` are **server-only** variables read by `api/groq.js`.
-- Never prefix `GROQ_API_KEY` with `VITE_` and never commit `.env.local`.
-
----
-
 ## Vercel Deployment
 
 [vercel.json](vercel.json) routes `/api/(.*)` to serverless functions and all frontend routes to `/index.html`.
